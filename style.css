@@ -1,0 +1,167 @@
+main {
+    padding: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    color: azure;
+    text-align: center;
+}
+
+body {
+   background-color: rgb(63, 139, 215);
+}
+
+header {
+    color: rgb(237, 237, 243);
+    text-align: center;
+    text-decoration: underline;
+    text-shadow: 5px 5px 5px lightgrey;
+    font-weight: bold;
+    font-size: x-large;
+    background-color: rgb(32, 78, 164);
+    padding: 10px;
+}
+
+img {
+    display: center;
+    width: 600px;
+    height: 600px;
+    border-radius: 60px;
+   
+}
+
+p {
+    background-color: rgb(27, 80, 179);
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.photo {
+  margin: 20px;
+  max-width: 400px;
+}
+
+.photo img {
+  width: 400px;
+  height: 400px;
+}
+
+a {
+text-decoration: none;
+color: rgb(237, 237, 243);
+text-transform: uppercase;
+border-radius: 5px;
+padding: 25px 10px 10px 10px;
+}
+
+nav ul {
+list-style-type: none;
+text-align: center;
+background-color:  rgb(32, 78, 164);
+}
+
+nav ul li {
+display: inline-block;
+padding: 20px;
+}
+
+a:hover, .active {
+background-color: rgb(0, 229, 255);
+color: rgb(23, 23, 23);
+box-shadow: 0px 7px 5px rgb(199, 203, 222);
+}
+
+nav {
+margin-top: 50px;
+box-shadow: 0px 2px 5px rgb(11, 84, 124);
+}
+
+h3 {
+  text-decoration: solid;
+  text-decoration: underline;
+}
+
+#services h1 { 
+  margin-top: 0;
+  text-align: center;
+}
+
+
+#services .container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 1fr;
+  gap: 40px;
+  padding-bottom: 20px;
+}
+
+#services img {
+ width:500px;
+ height:400px;
+  grid-column: 2 / 3;
+}
+
+#services .description {
+  width: 500px;
+  height: 700px;
+  margin: 20px;
+  grid-column: 3 / -1;
+}
+
+.contactme ul{
+list-style-type: none;
+text-align: center;
+
+}
+
+@media only screen and (max-width:700px){
+
+nav ul {
+display: grid;
+grid-template-columns: 1fr;
+background-color:  rgb(32, 78, 164);
+}
+
+nav ul li {
+grid-column: 1/-1;
+padding: 20px;
+}
+
+img{
+     display: center;
+    width: 300px;
+    height: 300px;
+    border-radius: 60px;
+}
+
+#services h1 { 
+  margin-top: 0;
+  text-align: center;
+
+}
+
+#services .container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows:1fr 1fr;
+
+}
+
+#services img {
+ width:400px;
+ height:400px;
+  grid-row: 2/ -1;
+  grid-column: 2/2;
+}
+
+#services .descriptions {
+  width: 400px;
+  height: 400px;
+  grid-row: 1/ 2;
+   grid-column:2/2;
+}
+
+}
